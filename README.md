@@ -1,3 +1,5 @@
+<img src="images/logo.png" alt="DiagramPilot logo" width="96">
+
 # DiagramPilot
 
 Change your draw.io diagrams by describing the change in plain English, inside VS Code. You see a before/after preview before
