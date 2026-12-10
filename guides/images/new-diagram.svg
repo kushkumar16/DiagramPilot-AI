@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="355" height="462" viewBox="9 -10 355 462" font-family="Helvetica, Arial, sans-serif">
+<rect x="9" y="-10" width="355" height="462" fill="#ffffff"/>
+<circle cx="187.0" cy="95.0" r="15.0" fill="#000000"/>
+<rect x="127.0" y="164.0" width="120.0" height="50.0" rx="5.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="187.0" y="181.8" font-size="12" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="187.0" dy="0.0">PS0</tspan><tspan x="187.0" dy="14.4">Active</tspan></text>
+<rect x="127.0" y="268.0" width="120.0" height="50.0" rx="5.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="187.0" y="285.8" font-size="12" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="187.0" dy="0.0">PS3</tspan><tspan x="187.0" dy="14.4">Idle</tspan></text>
+<rect x="127.0" y="372.0" width="120.0" height="50.0" rx="5.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="187.0" y="389.8" font-size="12" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="187.0" dy="0.0">PS4</tspan><tspan x="187.0" dy="14.4">Deep sleep</tspan></text>
+<polyline points="186.8,110.0 186.8,164.0" fill="none" stroke="#000000"/>
+<polygon points="186.8,164.0 182.3,154.0 191.3,154.0" fill="#000000" stroke="#000000"/>
+<polyline points="186.8,214.0 186.8,268.0" fill="none" stroke="#000000"/>
+<polygon points="186.8,268.0 182.3,258.0 191.3,258.0" fill="#000000" stroke="#000000"/>
+<rect x="148.5" y="233.8" width="76.6" height="14.2" fill="#ffffff"/>
+<text x="186.8" y="241.0" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="186.8" dy="0.0">idle timeout</tspan></text>
+<polyline points="186.8,318.0 186.8,372.0" fill="none" stroke="#000000"/>
+<polygon points="186.8,372.0 182.3,362.0 191.3,362.0" fill="#000000" stroke="#000000"/>
+<rect x="127.3" y="337.9" width="119.0" height="14.2" fill="#ffffff"/>
+<text x="186.8" y="345.0" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="186.8" dy="0.0">longer idle timeout</tspan></text>
+<polyline points="246.8,293.0 292.1,293.0 292.1,189.0 246.8,189.0" fill="none" stroke="#000000"/>
+<polygon points="246.8,189.0 256.8,184.5 256.8,193.5" fill="#000000" stroke="#000000"/>
+<rect x="247.8" y="233.8" width="88.7" height="14.2" fill="#ffffff"/>
+<text x="292.1" y="241.0" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="292.1" dy="0.0">doorbell write</tspan></text>
+<polyline points="127.0,397.0 81.4,397.0 81.4,189.0 127.0,189.0" fill="none" stroke="#000000"/>
+<polygon points="127.0,189.0 117.0,193.5 117.0,184.5" fill="#000000" stroke="#000000"/>
+<rect x="37.1" y="285.9" width="88.7" height="14.2" fill="#ffffff"/>
+<text x="81.4" y="293.0" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="81.4" dy="0.0">doorbell write</tspan></text>
+<text x="44.0" y="35.0" font-size="18.0" text-anchor="start" fill="#000000" font-weight="bold" dominant-baseline="middle"><tspan x="44.0" dy="0.0">SSD power states</tspan></text>
+</svg>
