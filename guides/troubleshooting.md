@@ -78,12 +78,31 @@ opposite change ("remove the LDPC decoder and link the two blocks again"). Keep 
 big change.
 
 ### A shape is missing from what the AI understands
-A plain shape with no name and no arrows counts as decoration, and legends are skipped. Give the shape a name or connect
-it with an arrow, then check again with **Show What the AI Understands**.
+The viewer says when something on the page is left out, under the toolbar: "5 things on this page are left out …".
+Click **Show them** to outline them on the picture. **Show What the AI Understands** lists them under "Left out", with
+the reason for each:
+
+- **legend:** a legend explains the drawing, so it isn't part of it.
+- **decoration:** a plain shape with no name and no arrows. Give it a name or connect it with an arrow.
+- **arrows not joined to shapes at both ends:** drag each end onto its shape until the shape's outline turns blue.
+- **pictures:** images aren't read.
+- **shapes with draw.io data:** a shape with a link, a tooltip or **Edit Data** properties isn't read yet.
+- **not recognised:** DiagramPilot doesn't know what the shape is. Tell the person who shared DiagramPilot with you, with the file if you can share it.
+
+Shapes you hid in draw.io, or that sit on a hidden layer, are left out too, just as draw.io leaves them out of the
+picture. DiagramPilot keeps them in the file but never reads or changes them. To include them, show the layer in
+draw.io (**View › Layers**).
+
+### A diagram won't open
+DiagramPilot doesn't read a file over 32 MB, with more than 200 pages, or with more than 20,000 shapes on one page;
+the error says which. Split the file into smaller ones in draw.io. A file that declares XML entities isn't read
+either: draw.io never writes them, so the file didn't come from draw.io as it is.
 
 ### PNG or PDF export fails
 Those two need the [draw.io desktop app](https://github.com/jgraph/drawio-desktop). SVG, PlantUML and Mermaid don't.
 
 ## Still stuck?
-Send the person who shared DiagramPilot with you the error message, your operating system, and your Python and VS Code versions. The text in
-**Output › DiagramPilot** helps too, but it can contain file names and diagram text, so check it before you share it.
+Run **DiagramPilot: Copy Diagnostics** and send the result, with the error message, to the person who shared DiagramPilot with you. It lists the
+versions of DiagramPilot, VS Code and Python, which AI is set up, and whether the draw.io app is found. It holds nothing
+from your diagrams and no keys. The text in **Output › DiagramPilot** helps too, but it can contain file names and
+diagram text, so check it before you share it.

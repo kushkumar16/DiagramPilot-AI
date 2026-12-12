@@ -18,6 +18,21 @@ The requests below are examples to copy. Put in the names from your own diagram.
 - Not sure what a block is called? **DiagramPilot: Show What the AI Understands** lists the names.
 - Not what you meant? Click **Refine…** in the preview and reword the request, or **Undo** after applying.
 
+## Click, then say what changes
+Open the diagram in **DiagramPilot: Open Diagram Viewer** and click the block, arrow, state or message you mean. Then
+type the change and press Enter. "This", "it" and "here" mean what you clicked, so DiagramPilot doesn't need to ask
+which one.
+
+- *Rename this to 'Fetch unit'* (one of two fetch blocks clicked)
+- *Rename this link to 'DMA data'* (one of two data links clicked)
+- *Add a V1P2_EN state on this transition* (an arrow clicked)
+
+To pick several, **Shift+click** them, or drag a box round them. Only what you picked changes.
+
+- *Make these yellow* (two blocks picked)
+- *Draw a box around these, titled 'Completion path'*
+- *Wrap these in a loop with the guard [more CQ entries]* (two messages picked)
+
 ## Command flows
 | To | Type |
 |---|---|
@@ -59,6 +74,37 @@ The requests below are examples to copy. Put in the names from your own diagram.
 *"Bring up the 1.2 V DDR VDDQ rail after the core rail and before releasing reset"*
 
 ![A power sequencer before and after: the state V1P2_DDR_EN is added after V0P9_EN](images/state-machine.svg)
+
+## Titles, remarks and notes
+Words with no box round them (the page's title, a remark) and notes can be changed, added and removed.
+
+| To | Type |
+|---|---|
+| Change the title | Change the title to 'NVMe controller (Gen5): blocks and command flow' |
+| Update a remark | The TCG path is in ECN-015 now, not ECN-012 |
+| Remove a remark | Remove the remark about the TCG path |
+| Add a title | Add the title 'SSD controller: read path' |
+| Add a note to a block | Add a note next to the DRAM: 'LPDDR5 in the next revision' |
+| Add a remark to a state | Add a remark next to FAULT: 'Cleared only by fault_clear' |
+| Add a note to a command flow | Add a note over the NVMe controller after step 4: 'PRP list read here when the transfer spans more than two pages' |
+
+A new remark or note goes beside its block, in the same region, where nothing else is. If there is no room there,
+DiagramPilot says so: name another block or side.
+
+## Dividers and brackets
+A divider separates two rows of blocks, or two phases of a command flow. A bracket groups blocks on one side, with a
+label. Neither is a link.
+
+| To | Type |
+|---|---|
+| Divide two rows | Draw a dividing line between the buffer manager and the DRAM, labelled 'On-chip / off-chip' |
+| Divide inside a region | Add a divider between Host driver and PCIe root port, labelled 'Host / device' |
+| Group blocks | Put a bracket under the DMA engine, PRP/SGL fetch and Data buffer, labelled 'Data path' |
+| Group states | Bracket V3P3_EN, V1P8_EN and V0P9_EN on the left as 'Rail bring-up' |
+| Mark a phase in a command flow | Add a divider after step 2 labelled 'Command fetch' |
+
+A divider that would cut through a block, or a bracket that would take in a block you didn't name, is refused with
+the reason. For a plain line joining two blocks, ask for a line with no arrowheads.
 
 ## Colours, text and shapes
 These work on flow, block and state diagrams.

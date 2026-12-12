@@ -2,7 +2,7 @@
 
 # DiagramPilot
 
-Change your draw.io diagrams by describing the change in plain English, inside VS Code. You see a before/after preview before
+Change your draw.io diagrams by describing the change in plain English, inside VS Code or in your browser. You see a before/after preview before
 anything is saved, and your layout and styles are kept.
 
 ![An NVMe read flow before and after: step 4a, DMA read data to host, is added](guides/images/command-flow.svg)
@@ -12,7 +12,7 @@ anything is saved, and your layout and styles are kept.
 ## Install
 You need VS Code, Python 3.10 or newer, and GitHub Copilot (signed in) or an Anthropic API key.
 
-1. Download `diagrampilot-0.1.1.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
+1. Download `diagrampilot-0.1.2.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
 2. In VS Code, open **Extensions**, then the **…** menu, then **Install from VSIX…**, and choose the file.
 3. Press `Ctrl+Shift+P` (`Cmd+Shift+P` on macOS) and run **DiagramPilot: Get Started**. It checks your setup and takes you
    through a first change on a sample diagram.
@@ -24,10 +24,14 @@ prepared in advance.
 - **Change a diagram:** open a `.drawio` file, press `Ctrl+Alt+U` (`Cmd+Alt+U` on macOS) and type, for example, *"Add an LDPC
   decoder between the NAND interface and the buffer manager"*. Check the preview, then click **Apply**.
 - **Draw a new one:** in Copilot Chat, type `@diagrampilot /new NVMe write path with the FUA check`.
+- **In your browser:** [use DiagramPilot on a local web page](guides/browser.md), with or without a key.
 
 ## Features
 - **Edits in plain English:** add, rename, move, connect or delete parts of command flows, block, state, activity,
   component, use case and class diagrams.
+- **Click to change:** click a block, arrow or message, or select several, then type what should change.
+- **Titles, notes, dividers and brackets:** add and change them in plain English too.
+- **In your browser:** a local web page to change diagrams and draw new ones.
 - **New diagrams from a description:** flows, state machines and block diagrams, laid out for you.
 - **Looks:** colours, fonts, shapes and arrow styles in flow, block and state diagrams.
 - **Safe changes:** every change is checked before it is saved, and you can undo it. If a request could mean more than one
@@ -40,10 +44,12 @@ prepared in advance.
 - **Readable git diffs:** `git diff` shows what changed in a diagram instead of raw XML.
 
 ## Guides
+- [Use it in your browser](guides/browser.md): with or without a Claude key
 - [What can I ask?](guides/what-can-i-ask.md): example requests to copy, with before and after pictures
 - [Use Claude or another AI agent](guides/claude-and-other-agents.md): Claude, Codex, Gemini CLI and others
 - [Troubleshooting](guides/troubleshooting.md): setup and Copilot problems
 
 ## What the AI sees
-DiagramPilot gives the AI your request and the diagram's names, labels and connections. An agent that can open files
-could also read the file itself. Use an AI your company has approved for the diagrams you open.
+DiagramPilot gives the AI your request and the diagram's names, labels, connections, titles and notes. An agent that can open files
+could also read the file itself. If you copy the prompt into another assistant (the browser page without a key), that
+text goes to it too. Use an AI your company has approved for the diagrams you open.

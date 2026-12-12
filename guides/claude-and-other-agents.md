@@ -40,9 +40,21 @@ The path contains the version number, so set the agent up again after you update
    claude mcp add --scope user diagrampilot -- python "ENGINE_PATH" mcp
    ```
 2. Check it with `claude mcp list`. It should say **Connected**.
-3. Start `claude` in the folder with your diagrams and ask (see [What to ask](#what-to-ask)).
+3. Optional: add DiagramPilot's skill, so Claude Code uses DiagramPilot for draw.io files without being told.
+   **Windows (PowerShell)**
+   ```powershell
+   $ext = Split-Path (Split-Path "ENGINE_PATH")
+   New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+   Copy-Item "$ext\skills\diagrampilot" "$HOME\.claude\skills\" -Recurse -Force
+   ```
+   **macOS and Linux**
+   ```bash
+   ext=$(dirname "$(dirname "ENGINE_PATH")")
+   mkdir -p ~/.claude/skills && cp -r "$ext/skills/diagrampilot" ~/.claude/skills/
+   ```
+4. Start `claude` in the folder with your diagrams and ask (see [What to ask](#what-to-ask)).
 
-After an update, run `claude mcp remove --scope user diagrampilot`, then step 1 again.
+After an update, run `claude mcp remove --scope user diagrampilot`, then steps 1 and 3 again.
 
 ## Other agents
 Any agent that can run a local MCP server works. MCP is the standard way to give an agent extra tools.
@@ -74,7 +86,9 @@ In this file, write each `\` in a Windows path as `\\`.
 asks for the parts one by one, the type is **stdio**, the command is `python`, and the arguments are the path and `mcp`.
 
 ## What to ask
-Name the file and say "use DiagramPilot", so that the agent doesn't edit the file by itself:
+Name the file. Copilot in VS Code gets DiagramPilot's skill with the extension, and Claude Code gets it with step 3
+above: the skill tells the agent to use DiagramPilot for draw.io files. Other agents don't have it, so say
+"use DiagramPilot" to make sure the agent doesn't edit the file by itself:
 
 - *Use DiagramPilot: in nvme_read.drawio, for reads, DMA the data to host memory (PRP) before posting the completion*
 - *Use DiagramPilot to draw gc.drawio: how garbage collection works in the FTL*
@@ -95,5 +109,5 @@ The agent may ask before it uses a tool. These are the five it can use:
 | `export_diagram` | Gives Mermaid or PlantUML text, or an SVG file |
 
 ## What the AI sees
-DiagramPilot gives the AI your request and the diagram's text: names, labels and connections. An agent that can open files
+DiagramPilot gives the AI your request and the diagram's text: names, labels, connections, titles and notes. An agent that can open files
 could also read the file itself. Use an AI your company has approved for the diagrams you open.
