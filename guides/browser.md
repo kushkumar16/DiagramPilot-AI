@@ -17,6 +17,9 @@ python "ENGINE_PATH" serve "C:\path\to\diagrams"
 [Find the engine's path](claude-and-other-agents.md#find-the-engines-path) shows what to put in place of `ENGINE_PATH`.
 On macOS and Linux, write `python3`.
 
+**No VS Code?** The `.vsix` file from the release is a zip. Copy it, rename the copy to `.zip` and unzip it. `ENGINE_PATH`
+is then `extension/backend/uml_ai.py` inside that folder.
+
 Your browser opens the page. If it doesn't, open the address the terminal prints. That address holds a key for this
 session, so don't share it. Press `Ctrl+C` in the terminal to stop.
 
