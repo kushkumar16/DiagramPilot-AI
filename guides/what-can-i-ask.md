@@ -121,6 +121,10 @@ These work on flow, block and state diagrams.
 ![An SSD controller before and after: a green Read cache box is added beside the buffer manager](images/looks.svg)
 
 ## New diagrams
+**From a spec or notes:** select the text in the editor, right-click and choose **Draw Diagram from Selection with AI**
+(paste from a PDF into a new file first). The selected text is sent to the AI as written, up to 20,000 characters, so
+use only text your AI service is approved for. On the command line: `uml_ai.py new flush.drawio --from flush.md`.
+
 Run **DiagramPilot: New Diagram with AI…**, or type `@diagrampilot /new` in Copilot Chat. Name the steps and say what
 happens when something fails.
 

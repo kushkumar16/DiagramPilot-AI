@@ -7,7 +7,7 @@ and the AI in one go. For details of any error, open **View › Output** and pic
 ### "DiagramPilot needs Python 3.10 or newer"
 1. Install Python from [python.org](https://www.python.org/downloads/). On Windows, tick **Add python.exe to PATH**.
 2. Close every VS Code window and open it again.
-3. Still not found? Put the full path of Python in the setting `diagramPilot.pythonPath`.
+3. Still not found? Put the full path of Python in the setting `diagramPilot.pythonPath`, in your user settings.
 
 To find that path, run `python -c "import sys; print(sys.executable)"` in a terminal (`python3` on macOS and Linux).
 
@@ -30,6 +30,12 @@ run **DiagramPilot: Set Anthropic API Key** to use Claude instead.
 
 ### "This version of VS Code has no language model API"
 Update VS Code.
+
+## A diagram isn't read right
+To see every diagram in a folder at once, run `python "ENGINE_PATH" scan "C:\path\to\diagrams"`
+([Find the engine's path](claude-and-other-agents.md#find-the-engines-path)). For each page it lists the type found, what
+was read, and how much was left out and why. It changes nothing and sends nothing anywhere. Add `--names` to see the
+words on the left-out shapes.
 
 ## Copilot Chat
 ### `@diagrampilot` doesn't appear

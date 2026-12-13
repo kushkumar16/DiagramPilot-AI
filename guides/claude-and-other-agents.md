@@ -17,7 +17,7 @@ DiagramPilot isn't tied to GitHub Copilot. Pick the row that fits:
 With a key set, these commands use Claude even if you also have Copilot. To choose yourself, set `diagramPilot.aiProvider`
 to `anthropic` or `copilot`. `@diagrampilot` in Copilot Chat always uses the model picked in the chat box.
 
-**Company gateway:** set `diagramPilot.apiBaseUrl` to its address, and `diagramPilot.apiAuth` to `bearer` if it needs that.
+**Company gateway:** set `diagramPilot.apiBaseUrl` to its address, and `diagramPilot.apiAuth` to `bearer` if it needs that. Set both in your user settings.
 
 ## Find the engine's path
 Agents outside VS Code start DiagramPilot's engine themselves, so they need to know where it is. This prints the path:

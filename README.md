@@ -12,7 +12,7 @@ anything is saved, and your layout and styles are kept.
 ## Install
 You need VS Code, Python 3.10 or newer, and GitHub Copilot (signed in) or an Anthropic API key.
 
-1. Download `diagrampilot-0.1.2.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
+1. Download `diagrampilot-0.1.3.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
 2. In VS Code, open **Extensions**, then the **…** menu, then **Install from VSIX…**, and choose the file.
 3. Press `Ctrl+Shift+P` (`Cmd+Shift+P` on macOS) and run **DiagramPilot: Get Started**. It checks your setup and takes you
    through a first change on a sample diagram.
@@ -31,8 +31,10 @@ prepared in advance.
   component, use case and class diagrams.
 - **Click to change:** click a block, arrow or message, or select several, then type what should change.
 - **Titles, notes, dividers and brackets:** add and change them in plain English too.
-- **In your browser:** a local web page to change diagrams and draw new ones.
-- **New diagrams from a description:** flows, state machines and block diagrams, laid out for you.
+- **In your browser:** a local web page to change diagrams and draw new ones. An **Edit** button, off by default, opens a
+  file in draw.io to adjust it by hand.
+- **New diagrams from a description:** flows, state machines and block diagrams, laid out for you. Select text from a
+  spec and right-click to draw it.
 - **Looks:** colours, fonts, shapes and arrow styles in flow, block and state diagrams.
 - **Safe changes:** every change is checked before it is saved, and you can undo it. If a request could mean more than one
   thing, DiagramPilot asks.
@@ -52,4 +54,5 @@ prepared in advance.
 ## What the AI sees
 DiagramPilot gives the AI your request and the diagram's names, labels, connections, titles and notes. An agent that can open files
 could also read the file itself. If you copy the prompt into another assistant (the browser page without a key), that
-text goes to it too. Use an AI your company has approved for the diagrams you open.
+text goes to it too. Text you draw a diagram from is sent as written. If you turn on **Edit**,
+the draw.io page at the address you set gets the whole file. Use an AI and an editor your company has approved.
