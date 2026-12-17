@@ -120,7 +120,32 @@ These work on flow, block and state diagrams.
 
 ![An SSD controller before and after: a green Read cache box is added beside the buffer manager](images/looks.svg)
 
+## Rename a name everywhere
+When the spec changes a term, run **DiagramPilot: Rename a Name in All Diagrams…** (or right-click a folder). Give the
+name as it is drawn and the new one: DiagramPilot lists the diagrams that draw it, you choose, and **Undo All** puts
+every one back. It uses no AI. Only a shape, lifeline or class whose whole name is that term changes, so a longer name
+containing it and arrow labels stay as they are; a page where it would be unclear (two shapes with that name, or the
+new name already there) is skipped and said. On the command line: `uml_ai.py rename folder "Cmd fetch" "Command fetch"`
+lists the pages, and `--apply` writes them (use git to undo).
+## Check a diagram
+Run **DiagramPilot: Check Diagram for Problems** (or **Check** in the browser page) to see what a reader would find
+wrong: a state nothing leaves, a step nothing leads to, a decision with one way out or an arrow with no answer on it,
+a shape joined to nothing. It uses no AI and sends nothing anywhere. A *problem* is nearly always a mistake; a *note*
+is worth a look and is often intended. On the command line: `uml_ai.py check order.drawio` (`--strict` exits with
+status 1 on a problem, for CI). Class diagrams have no checks yet.
+
+## One change notice, several diagrams
+Run **DiagramPilot: Apply a Change Notice to Diagrams…** and pick the notice (an ECN, say) as a text file, or select its
+text first. DiagramPilot lists the diagrams in the folder that draw something the notice names; choose which to change.
+Each one gets its own before/after preview: **Apply**, or close it to skip. The notice's text goes to the AI, so use only
+text your AI service is approved for, up to 20,000 characters. A diagram the notice names in other words is not listed.
+
 ## New diagrams
+**From RTL or C code:** right-click a SystemVerilog, Verilog, VHDL or C/C++ file and choose **Draw State Machine from
+Code**. It draws the states and transitions of the `case (state)` or `switch (state)` block, with the `if` condition on
+each arrow. No AI is used and nothing is sent anywhere. Check the initial state: it is taken from the list of states,
+not from the reset logic. On the command line: `uml_ai.py new fsm.drawio --code power_seq.sv`.
+
 **From a spec or notes:** select the text in the editor, right-click and choose **Draw Diagram from Selection with AI**
 (paste from a PDF into a new file first). The selected text is sent to the AI as written, up to 20,000 characters, so
 use only text your AI service is approved for. On the command line: `uml_ai.py new flush.drawio --from flush.md`.
