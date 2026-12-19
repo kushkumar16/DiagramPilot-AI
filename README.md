@@ -12,7 +12,7 @@ anything is saved, and your layout and styles are kept.
 ## Install
 You need VS Code, Python 3.10 or newer, and GitHub Copilot (signed in) or an Anthropic API key.
 
-1. Download `diagrampilot-0.1.4.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
+1. Download `diagrampilot-0.1.5.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
 2. In VS Code, open **Extensions**, then the **…** menu, then **Install from VSIX…**, and choose the file.
 3. Press `Ctrl+Shift+P` (`Cmd+Shift+P` on macOS) and run **DiagramPilot: Get Started**. It checks your setup and takes you
    through a first change on a sample diagram.
@@ -33,11 +33,11 @@ prepared in advance.
 - **Titles, notes, dividers and brackets:** add and change them in plain English too.
 - **In your browser:** a local web page to change diagrams and draw new ones. An **Edit** button, off by default, opens a
   file in draw.io to adjust it by hand.
-- **New diagrams from a description:** flows, state machines and block diagrams, laid out for you. Select text from a
+- **New diagrams from a description:** flows, state machines, block diagrams and sequence diagrams, laid out for you. Select text from a
   spec and right-click to draw it.
 - **Draw from code:** a state machine from your SystemVerilog, Verilog, VHDL or C/C++ source, without AI.
 - **Across diagrams:** apply one change notice to the diagrams it names, or rename a name in all of them.
-- **Check a diagram:** finds states nothing leaves, unanswered decisions and unconnected shapes, without AI.
+- **Check a diagram:** finds states nothing leaves, unanswered decisions and unconnected shapes, without AI. Your AI can then propose the fix.
 - **Looks:** colours, fonts, shapes and arrow styles in flow, block and state diagrams.
 - **Safe changes:** every change is checked before it is saved, and you can undo it. If a request could mean more than one
   thing, DiagramPilot asks.

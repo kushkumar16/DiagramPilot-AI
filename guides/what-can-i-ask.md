@@ -130,8 +130,10 @@ lists the pages, and `--apply` writes them (use git to undo).
 ## Check a diagram
 Run **DiagramPilot: Check Diagram for Problems** (or **Check** in the browser page) to see what a reader would find
 wrong: a state nothing leaves, a step nothing leads to, a decision with one way out or an arrow with no answer on it,
-a shape joined to nothing. It uses no AI and sends nothing anywhere. A *problem* is nearly always a mistake; a *note*
-is worth a look and is often intended. On the command line: `uml_ai.py check order.drawio` (`--strict` exits with
+a shape joined to nothing. The check itself uses no AI and sends nothing anywhere. A *problem* is nearly always a mistake; a *note*
+is worth a look and is often intended. To fix a problem, click **Fix First Problem** in VS Code (in the browser page the
+request box is filled in for you): the problem goes to your AI as a request, with the usual preview and Undo, and the
+AI asks when it cannot tell how it should be fixed. That step does use your AI. On the command line: `uml_ai.py check order.drawio` (`--strict` exits with
 status 1 on a problem, for CI). Class diagrams have no checks yet.
 
 ## One change notice, several diagrams
