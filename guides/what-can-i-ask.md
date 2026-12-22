@@ -159,10 +159,16 @@ happens when something fails.
 |---|---|
 | A flow | Flow for bringing up an NVMe controller: disable it and wait for CSTS.RDY to clear, set up the admin queue registers, set CC.EN and wait for CSTS.RDY, identify the controller, then create the I/O queues. Fail if either wait times out |
 | A state machine | State machine for SSD power states: PS0 is active, PS3 is idle and PS4 is deep sleep. The drive drops to PS3 and then PS4 on idle timeouts, and any doorbell write brings it back to PS0 |
+| A sequence diagram | Sequence diagram of an NVMe read: the host rings the SQ tail doorbell, the controller fetches the command, reads the page from NAND, DMAs the data to the host, posts the CQ entry and raises MSI-X. |
 | A block diagram | Block diagram of an SSD controller. The host connects over PCIe to the NVMe front end. Inside the controller there is the FTL CPU, a buffer manager, an LDPC engine and the NAND interface. DRAM hangs off the buffer manager and the NAND flash off the NAND interface |
 
 *The SSD power states request draws:*
 
 ![A new state machine: PS0 active, PS3 idle and PS4 deep sleep, with idle timeouts and doorbell writes](images/new-diagram.svg)
 
-Sequence and class diagrams can be changed, but not drawn from a blank page.
+*The NVMe read request draws a sequence diagram:*
+
+![A new sequence diagram: the host, controller and NAND exchanging the doorbell, command fetch, page read, DMA, CQ entry and MSI-X](images/new-sequence.svg)
+
+Name who takes part and what each one sends, in order. For a sequence diagram, say "sequence diagram" in the request.
+Class diagrams can be changed, but not drawn from a blank page.

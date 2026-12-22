@@ -12,7 +12,7 @@ anything is saved, and your layout and styles are kept.
 ## Install
 You need VS Code, Python 3.10 or newer, and GitHub Copilot (signed in) or an Anthropic API key.
 
-1. Download `diagrampilot-0.1.5.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
+1. Download `diagrampilot-0.1.6.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
 2. In VS Code, open **Extensions**, then the **…** menu, then **Install from VSIX…**, and choose the file.
 3. Press `Ctrl+Shift+P` (`Cmd+Shift+P` on macOS) and run **DiagramPilot: Get Started**. It checks your setup and takes you
    through a first change on a sample diagram.
@@ -44,7 +44,7 @@ prepared in advance.
 - **Your choice of AI:** GitHub Copilot, Claude, or another agent such as Codex or Gemini CLI.
 - **Check against code:** finds state names, transitions and values that no longer match your C, C++, SystemVerilog,
   Verilog or VHDL. It runs on your machine, without AI.
-- **Viewer and export:** a live viewer in VS Code, and export to SVG, PlantUML and Mermaid. PNG and PDF need the draw.io
+- **Viewer and export:** a live viewer in VS Code, and export to an interactive web page (one file you can open in any browser or email: zoom, click an element, search, and step through a sequence diagram message by message), SVG, PlantUML and Mermaid. PNG and PDF need the draw.io
   desktop app.
 - **Readable git diffs:** `git diff` shows what changed in a diagram instead of raw XML.
 

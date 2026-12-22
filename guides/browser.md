@@ -4,7 +4,7 @@ DiagramPilot can run as a small web page on your own computer. That suits anyone
 VS Code. It does two things:
 - **Change a diagram:** pick a draw.io file, click what to change (or don't), describe the change, look at the before
   and after, then apply it, with Undo, or download the result.
-- **Draw a new diagram:** describe a flow, a state machine or a block diagram, look at it, then save it in the folder
+- **Draw a new diagram:** describe a flow, a state machine, a block diagram or a sequence diagram, look at it, then save it in the folder
   or download it.
 
 ## Start it

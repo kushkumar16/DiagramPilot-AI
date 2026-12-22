@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="787" viewBox="10 -37 480 787" font-family="Helvetica, Arial, sans-serif">
+<rect x="10" y="-37" width="480" height="787" fill="#ffffff"/>
+<g fill="none" stroke="#000000"><circle cx="90.0" cy="43.333333333333336" r="3.3333333333333335" fill="#ffffff"/><line x1="90.0" y1="46.666666666666664" x2="90.0" y2="66.0"/><line x1="80.0" y1="56.0" x2="100.0" y2="56.0"/><polyline points="80.0,80.0 90.0,66.0 100.0,80.0"/></g>
+<text x="90.0" y="90.0" font-size="12" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="90.0" dy="0.0">Host</tspan></text>
+<line x1="90.0" y1="100.0" x2="90.0" y2="720.0" stroke="#000000" stroke-dasharray="6 4"/>
+<rect x="200.0" y="40.0" width="100.0" height="40" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="250.0" y="60.0" font-size="12" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="250.0" dy="0.0">Controller</tspan></text>
+<line x1="250.0" y1="80.0" x2="250.0" y2="720.0" stroke="#000000" stroke-dasharray="6 4"/>
+<rect x="360.0" y="40.0" width="100.0" height="40" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="410.0" y="60.0" font-size="12" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="410.0" dy="0.0">NAND</tspan></text>
+<line x1="410.0" y1="80.0" x2="410.0" y2="720.0" stroke="#000000" stroke-dasharray="6 4"/>
+<polyline points="90.0,110.0 250.0,110.0" fill="none" stroke="#000000"/>
+<polyline points="240.0,114.5 250.0,110.0 240.0,105.5" fill="none" stroke="#000000"/>
+<rect x="104.5" y="94.9" width="131.1" height="14.2" fill="#ffffff"/>
+<text x="170.0" y="102.1" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="170.0" dy="0.0">Ring SQ tail doorbell</tspan></text>
+<polyline points="250.0,150.0 90.0,150.0" fill="none" stroke="#000000"/>
+<polygon points="90.0,150.0 100.0,145.5 100.0,154.5" fill="#000000" stroke="#000000"/>
+<rect x="104.5" y="134.9" width="131.1" height="14.2" fill="#ffffff"/>
+<text x="170.0" y="142.1" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="170.0" dy="0.0">Fetch command from SQ</tspan></text>
+<polyline points="250.0,190.0 410.0,190.0" fill="none" stroke="#000000"/>
+<polygon points="410.0,190.0 400.0,194.5 400.0,185.5" fill="#000000" stroke="#000000"/>
+<rect x="300.8" y="174.9" width="58.5" height="14.2" fill="#ffffff"/>
+<text x="330.0" y="182.1" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="330.0" dy="0.0">Read page</tspan></text>
+<polyline points="410.0,230.0 250.0,230.0" fill="none" stroke="#000000" stroke-dasharray="6 4"/>
+<polyline points="258.0,226.4 250.0,230.0 258.0,233.6" fill="none" stroke="#000000"/>
+<rect x="300.8" y="214.9" width="58.5" height="14.2" fill="#ffffff"/>
+<text x="330.0" y="222.1" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="330.0" dy="0.0">Page data</tspan></text>
+<polyline points="250.0,270.0 90.0,270.0" fill="none" stroke="#000000"/>
+<polygon points="90.0,270.0 100.0,265.5 100.0,274.5" fill="#000000" stroke="#000000"/>
+<rect x="80.3" y="254.9" width="179.5" height="14.2" fill="#ffffff"/>
+<text x="170.0" y="262.1" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="170.0" dy="0.0">DMA data to host memory (PRP)</tspan></text>
+<polyline points="250.0,310.0 90.0,310.0" fill="none" stroke="#000000"/>
+<polygon points="90.0,310.0 100.0,305.5 100.0,314.5" fill="#000000" stroke="#000000"/>
+<rect x="128.7" y="294.9" width="82.7" height="14.2" fill="#ffffff"/>
+<text x="170.0" y="302.1" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="170.0" dy="0.0">Post CQ entry</tspan></text>
+<polyline points="250.0,350.0 90.0,350.0" fill="none" stroke="#000000"/>
+<polyline points="100.0,345.5 90.0,350.0 100.0,354.5" fill="none" stroke="#000000"/>
+<rect x="104.5" y="334.9" width="131.1" height="14.2" fill="#ffffff"/>
+<text x="170.0" y="342.1" font-size="11" text-anchor="middle" fill="#000000" dominant-baseline="middle"><tspan x="170.0" dy="0.0">Raise MSI-X interrupt</tspan></text>
+<text x="44.0" y="8.6" font-size="16.0" text-anchor="start" fill="#000000" font-weight="bold" dominant-baseline="middle"><tspan x="44.0" dy="0.0">NVMe read</tspan></text>
+</svg>
