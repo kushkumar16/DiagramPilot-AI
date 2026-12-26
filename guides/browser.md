@@ -7,6 +7,19 @@ VS Code. It does two things:
 - **Draw a new diagram:** describe a flow, a state machine, a block diagram or a sequence diagram, look at it, then save it in the folder
   or download it.
 
+## As a Chrome or Edge extension (no Python)
+The same page also comes as a browser extension, with nothing else to install.
+
+1. Unzip `diagrampilot-chrome-VERSION.zip` from the release. It holds a folder called `diagrampilot`.
+2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
+3. Click **Load unpacked** and pick the `diagrampilot` folder. A welcome tab opens with a sample to try.
+
+Then click the DiagramPilot icon and **Choose folder**, or right-click a `.drawio.svg` open in its own tab and choose
+**Edit with DiagramPilot**. To let DiagramPilot ask Claude, click the **AI** chip and paste your key. It stays in the browser.
+Without a key, use **Copy the prompt** as below. The **Help** link at the top of the page opens the welcome tab again.
+
+Firefox has no folder picker, so the extension is for Chrome and Edge only.
+
 ## Start it
 **From VS Code:** run **DiagramPilot: Open in Browser** (`Ctrl+Shift+P`), or right-click a folder in the Explorer and
 choose it. Your browser opens on that folder. A Claude key you saved in VS Code is used there too, unless the AI
@@ -21,9 +34,6 @@ python "ENGINE_PATH" serve "C:\path\to\diagrams"
 
 [Find the engine's path](claude-and-other-agents.md#find-the-engines-path) shows what to put in place of `ENGINE_PATH`.
 On macOS and Linux, write `python3`.
-
-**No VS Code?** The `.vsix` file from the release is a zip. Copy it, rename the copy to `.zip` and unzip it. `ENGINE_PATH`
-is then `extension/backend/uml_ai.py` inside that folder.
 
 **No VS Code?** The `.vsix` file from the release is a zip. Copy it, rename the copy to `.zip` and unzip it. `ENGINE_PATH`
 is then `extension/backend/uml_ai.py` inside that folder.

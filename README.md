@@ -12,7 +12,7 @@ anything is saved, and your layout and styles are kept.
 ## Install
 You need VS Code, Python 3.10 or newer, and GitHub Copilot (signed in) or an Anthropic API key.
 
-1. Download `diagrampilot-0.1.6.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
+1. Download `diagrampilot-0.1.7.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
 2. In VS Code, open **Extensions**, then the **…** menu, then **Install from VSIX…**, and choose the file.
 3. Press `Ctrl+Shift+P` (`Cmd+Shift+P` on macOS) and run **DiagramPilot: Get Started**. It checks your setup and takes you
    through a first change on a sample diagram.
@@ -24,7 +24,8 @@ prepared in advance.
 - **Change a diagram:** open a `.drawio` file, press `Ctrl+Alt+U` (`Cmd+Alt+U` on macOS) and type, for example, *"Add an LDPC
   decoder between the NAND interface and the buffer manager"*. Check the preview, then click **Apply**.
 - **Draw a new one:** in Copilot Chat, type `@diagrampilot /new NVMe write path with the FUA check`.
-- **In your browser:** [use DiagramPilot on a local web page](guides/browser.md), with or without a key.
+- **In your browser:** [use DiagramPilot on a local web page](guides/browser.md), with or without a key, or add it to
+  Chrome or Edge with no Python.
 
 ## Features
 - **Edits in plain English:** add, rename, move, connect or delete parts of command flows, block, state, activity,
@@ -32,7 +33,7 @@ prepared in advance.
 - **Click to change:** click a block, arrow or message, or select several, then type what should change.
 - **Titles, notes, dividers and brackets:** add and change them in plain English too.
 - **In your browser:** a local web page to change diagrams and draw new ones. An **Edit** button, off by default, opens a
-  file in draw.io to adjust it by hand.
+  file in draw.io to adjust it by hand. Also as a Chrome and Edge extension, with no Python to install.
 - **New diagrams from a description:** flows, state machines, block diagrams and sequence diagrams, laid out for you. Select text from a
   spec and right-click to draw it.
 - **Draw from code:** a state machine from your SystemVerilog, Verilog, VHDL or C/C++ source, without AI.

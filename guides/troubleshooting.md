@@ -92,7 +92,6 @@ the reason for each:
 - **decoration:** a plain shape with no name and no arrows. Give it a name or connect it with an arrow.
 - **arrows not joined to shapes at both ends:** drag each end onto its shape until the shape's outline turns blue.
 - **pictures:** images aren't read.
-- **shapes with draw.io data:** a shape with a link, a tooltip or **Edit Data** properties isn't read yet.
 - **not recognised:** DiagramPilot doesn't know what the shape is. Tell the person who shared DiagramPilot with you, with the file if you can share it.
 
 Shapes you hid in draw.io, or that sit on a hidden layer, are left out too, just as draw.io leaves them out of the
