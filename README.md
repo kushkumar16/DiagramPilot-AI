@@ -12,7 +12,7 @@ anything is saved, and your layout and styles are kept.
 ## Install
 You need VS Code, Python 3.10 or newer, and GitHub Copilot (signed in) or an Anthropic API key.
 
-1. Download `diagrampilot-0.1.8.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
+1. Download `diagrampilot-0.1.9.vsix` from the [latest release](https://github.com/kushkumar16/DiagramPilot-AI/releases/latest).
 2. In VS Code, open **Extensions**, then the **…** menu, then **Install from VSIX…**, and choose the file.
 3. Press `Ctrl+Shift+P` (`Cmd+Shift+P` on macOS) and run **DiagramPilot: Get Started**. It checks your setup and takes you
    through a first change on a sample diagram.
